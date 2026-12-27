@@ -1,0 +1,25 @@
+[
+  {
+    "title": "菜单管理",
+    "route": "#/user-management/menus",
+    "status": "no verified page-specific headers"
+  },
+  {
+    "title": "角色管理",
+    "route": "#/user-management/roles",
+    "status": "no verified page-specific headers"
+  },
+  {
+    "title": "用户管理",
+    "route": "#/user-management/users",
+    "headers": [
+      "用户名",
+      "显示名",
+      "用户类型",
+      "状态",
+      "角色",
+      "操作"
+    ],
+    "fields": []
+  }
+]
